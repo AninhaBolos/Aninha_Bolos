@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aninha Bolos | Salgados, Bolos, Pizzas e Hambúrgueres</title>
+    <meta name="description" content="Aninha Bolos - Os melhores salgados, bolos, pizzas e hambúrgueres da região. Faça seu pedido pelo WhatsApp!">
+    <link rel="canonical" href="https://i.ibb.co/MkVXKBgY/image-14.png" />
+    <!-- Schema LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Aninha Bolos",
+      "image": "https://marmitexdesucesso.com.br/wp-content/uploads/2024/09/tipos-de-salgados-para-lanchonete-1.jpg",
+      "@id": "",
+      "url": "",
+      "telephone": "+55-XX-XXXX-XXXX",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "",
+        "addressRegion": "",
+        "postalCode": "",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -23.5505,
+        "longitude": -46.6333
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "sameAs": []
+    }
+    </script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+        /* Reset e variáveis CSS avançadas */
+        :root {
+            --marrom: #7A4B2B;
+            --marrom-escuro: #5C3426;
+            --preto: #000000;
+            --bege: #F5E1C6;
+            --off-white: #FFF8F2;
+            --borda-radius: 12px;
+            --sombra: 0 4px 20px rgba(0, 0, 0, 0.1);
+            --sombra-intensa: 0 10px 40px rgba(0, 0, 0, 0.15);
+            --transicao: all 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);
+            --transicao-rapida: all 0.2s cubic-bezier(0.215, 0.61, 0.355, 1);
+            
+            /* Gradientes */
+            --gradiente-marrom: linear-gradient(135deg, var(--marrom) 0%, var(--marrom-escuro) 100%);
+            --gradiente-bege: linear-gradient(135deg, var(--bege) 0%, var(--off-white) 100%);
+            --gradiente-dourado: linear-gradient(135deg, #F5E1C6 0%, #E8D0B3 50%, #D4B992 100%);
+            --gradiente-overlay: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%);
+            --gradiente-texto: linear-gradient(135deg, var(--marrom) 0%, var(--marrom-escuro) 100%);
+            
+            /* Efeitos de brilho */
+            --brilho-dourado: 0 0 20px rgba(245, 225, 198, 0.4);
+            --brilho-marrom: 0 0 15px rgba(122, 75, 43, 0.3);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--preto);
+            background-color: var(--off-white);
+            overflow-x: hidden;
+        }
+        
+        /* Efeito de partículas de fundo */
+        .particles-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        .particle {
+            position: absolute;
+            background: var(--bege);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float 20s infinite linear;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.3;
+            }
+            50% {
+                opacity: 0.1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0.3;
+            }
+        }
+        
+        /* Estilos para Header com animação avançada */
+        .header {
+            background: var(--gradiente-marrom);
+            color: var(--off-white);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--sombra-intensa);
+            transition: var(--transicao);
+            backdrop-filter: blur(10px);
+        }
+        
+        .header.scrolled {
+            padding: 0.5rem 1rem;
+            background: rgba(122, 75, 43, 0.95);
+            backdrop-filter: blur(15px);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: var(--gradiente-dourado);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            padding: 0.5rem 1rem;
+            border-radius: var(--borda-radius);
+            overflow: hidden;
+        }
+        
+        .logo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.7s ease;
+        }
+        
+        .logo:hover::before {
+            left: 100%;
+        }
+        
+        .nav-links {
+            display: none;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 1.5rem;
+            position: relative;
+        }
+        
+        .nav-links a {
+            color: var(--off-white);
+            text-decoration: none;
+            transition: var(--transicao);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--bege);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-links a:hover {
+            color: var(--bege);
+            transform: translateY(-2px);
+        }
+        
+        .menu-toggle {
+            background: none;
+            border: none;
+            color: var(--off-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transicao);
+            padding: 0.5rem;
+            border-radius: 4px;
+        }
+        
+        .menu-toggle:hover {
+            background: rgba(255,255,255,0.1);
+            transform: scale(1.1);
+        }
+        
+        /* Estilos para Hero com animações avançadas */
+        
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .hero-slides {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1.5s cubic-bezier(0.215, 0.61, 0.355, 1);
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.1);
+            filter: brightness(0.8);
+        }
+        
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+            filter: brightness(0.9);
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradiente-overlay);
+            z-index: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: var(--off-white);
+            padding: 0 1rem;
+            max-width: 800px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s ease 0.5s forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-title {
+            font-family: 'dancing script', cursive;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 10px rgb(255, 255, 255);
+            background: linear-gradient(to right, var(--off-white), var(--bege));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            text-shadow: 1px 1px 5px rgba(255, 255, 255, 0.5);
+            animation: fadeIn 1s ease 0.8s forwards;
+            opacity: 0;
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 0.9;
+            transform: translateY(0);
+            }
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeIn 1s ease 1s forwards;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transicao);
+            cursor: pointer;
+            border: none;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--sombra);
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.7s ease;
+        }
+        
+        .btn:hover::before {
+            left: 100%;
+        }
+        
+        .btn-primary {
+            background: var(--gradiente-marrom);
+            color: var(--off-white);
+            box-shadow: var(--brilho-marrom);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(122, 75, 43, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: #b3b3b3;
+            border: 2px solid var(--off-white);
+            backdrop-filter: blur(5px);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--off-white);
+            color: var(--marrom);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Efeito de vapor sobre produtos quentes */
+        .steam-container {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            pointer-events: none;
+        }
+        
+        .steam {
+            position: absolute;
+            bottom: 0;
+            width: 10px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            filter: blur(8px);
+            animation: steam-animation 4s infinite ease-out;
+        }
+        
+        .steam:nth-child(1) {
+            left: 20%;
+            animation-delay: 0s;
+        }
+        
+        .steam:nth-child(2) {
+            left: 50%;
+            animation-delay: 1s;
+        }
+        
+        .steam:nth-child(3) {
+            left: 80%;
+            animation-delay: 2s;
+        }
+        
+        @keyframes steam-animation {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 0;
+            }
+            50% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-100px) scale(1.5);
+                opacity: 0;
+            }
+        }
+        
+        /* Estilos para Cardápio com animações avançadas */
+        .section {
+            padding: 5rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--marrom);
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: var(--gradiente-marrom);
+            border-radius: 3px;
+        }
+        
+        .menu-filters {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease 0.3s forwards;
+        }
+        
+        .filter-btn {
+            padding: 0.7rem 1.5rem;
+            background: var(--gradiente-bege);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transicao);
+            font-weight: 600;
+            color: var(--marrom);
+            box-shadow: var(--sombra);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .filter-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradiente-marrom);
+            opacity: 0;
+            transition: var(--transicao);
+            z-index: -1;
+        }
+        
+        .filter-btn.active {
+            background: var(--gradiente-marrom);
+            color: var(--off-white);
+            transform: translateY(-3px);
+            box-shadow: var(--brilho-marrom);
+        }
+        
+        .filter-btn:not(.active):hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(122, 75, 43, 0.2);
+        }
+        
+        .search-bar {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto 3rem;
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--bege);
+            border-radius: 50px;
+            font-size: 1rem;
+            transition: var(--transicao);
+            background: var(--off-white);
+            box-shadow: var(--sombra);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease 0.5s forwards;
+        }
+        
+        .search-bar:focus {
+            outline: none;
+            border-color: var(--marrom);
+            box-shadow: 0 0 0 3px rgba(122, 75, 43, 0.2);
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .menu-item {
+            background-color: white;
+            border-radius: var(--borda-radius);
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicao);
+            opacity: 0;
+            transform: translateY(30px);
+            position: relative;
+        }
+        
+        .menu-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: var(--sombra-intensa);
+        }
+        
+        .menu-item-img-container {
+            position: relative;
+            overflow: hidden;
+            height: 200px;
+        }
+        
+        .menu-item-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transicao);
+        }
+        
+        .menu-item:hover .menu-item-img {
+            transform: scale(1.1);
+        }
+        
+        .menu-item-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradiente-overlay);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transicao);
+        }
+        
+        .menu-item:hover .menu-item-overlay {
+            opacity: 1;
+        }
+        
+        .menu-item-content {
+            padding: 1.5rem;
+            position: relative;
+        }
+        
+        .menu-item-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--marrom);
+            background: var(--gradiente-texto);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .menu-item-desc {
+            margin-bottom: 1rem;
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        .menu-item-price {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: var(--marrom);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .menu-item-price::before {
+            content: 'R$';
+            font-size: 1rem;
+            opacity: 0.7;
+        }
+        
+        .menu-item-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .btn-small {
+            padding: 0.6rem 1.2rem;
+            font-size: 0.9rem;
+            border-radius: 30px;
+        }
+        
+        /* Estilos para WhatsApp flutuante com animações */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            text-decoration: none;
+            transition: var(--transicao);
+            animation: pulse 2s infinite, float 6s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 5px 25px rgba(37, 211, 102, 0.7);
+            }
+            100% {
+                box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(5deg);
+            animation: none;
+        }
+        
+        .whatsapp-float::after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            border-radius: 50%;
+            border: 2px solid #25D366;
+            animation: ripple 1.5s linear infinite;
+            opacity: 0;
+        }
+        
+        @keyframes ripple {
+            0% {
+                transform: scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+        
+        /* Estilos para Mini-cart com animações */
+        .mini-cart {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            background: var(--gradiente-marrom);
+            color: var(--off-white);
+            border-radius: var(--borda-radius);
+            padding: 1.5rem;
+            box-shadow: var(--sombra-intensa);
+            z-index: 1000;
+            display: none;
+            transform: translateY(100px) scale(0.9);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .mini-cart.active {
+            display: block;
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+        
+        .cart-items {
+            margin-bottom: 1rem;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid rgba(245, 225, 198, 0.3);
+            animation: slideInRight 0.3s ease;
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .cart-total {
+            font-weight: bold;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        /* Estilos para outras seções */
+        .about, .contact, .gallery, .faq {
+            background-color: white;
+            margin: 2rem auto;
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra);
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about::before, .contact::before, .gallery::before, .faq::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradiente-marrom);
+        }
+        
+        .promo-banner {
+            background: var(--gradiente-marrom);
+            color: var(--off-white);
+            padding: 1.5rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .promo-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            animation: shine 3s infinite;
+        }
+        
+        @keyframes shine {
+            0% {
+                left: -100%;
+            }
+            100% {
+                left: 100%;
+            }
+        }
+        
+        /* Estilos para Footer */
+        .footer {
+            background: var(--gradiente-marrom);
+            color: var(--off-white);
+            padding: 3rem 1rem;
+            text-align: center;
+            position: relative;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradiente-dourado);
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: var(--off-white);
+            text-decoration: none;
+            transition: var(--transicao);
+            position: relative;
+        }
+        
+        .footer-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--bege);
+            transition: width 0.3s ease;
+        }
+        
+        .footer-links a:hover::after {
+            width: 100%;
+        }
+        
+        .footer-links a:hover {
+            color: var(--bege);
+        }
+        
+        /* Estilos responsivos */
+        @media (min-width: 768px) {
+            .menu-toggle {
+                display: none;
+            }
+            
+            .nav-links {
+                display: flex;
+            }
+            
+            .hero-title {
+                font-size: 3.5rem;
+            }
+            
+            .section-title {
+                font-size: 3rem;
+            }
+        }
+        
+        /* Estilos para LGPD */
+        .cookie-consent {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 1.5rem;
+            z-index: 2000;
+            display: none;
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .cookie-consent.active {
+            display: block;
+            animation: slideInUp 0.5s ease;
+        }
+        
+        .cookie-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .cookie-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .cookie-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        /* Progress bar de scroll */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 4px;
+            background: var(--gradiente-marrom);
+            z-index: 101;
+            transition: width 0.1s ease;
+        }
+        
+        /* Toast notifications */
+        .toast {
+            position: fixed;
+            bottom: 100px;
+            right: 2rem;
+            background: var(--gradiente-marrom);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: var(--borda-radius);
+            box-shadow: var(--sombra-intensa);
+            z-index: 1000;
+            transform: translateX(150%);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .toast.active {
+            transform: translateX(0);
+        }
+        
+        .toast.success {
+            background: var(--gradiente-marrom);
+        }
+        
+        .toast.error {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        /* Efeitos de confete */
+        .confetti-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 10000;
+            display: none;
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: var(--bege);
+            opacity: 0;
+            animation: confetti-fall 5s linear forwards;
+        }
+        
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Efeito de partículas de fundo -->
+    <div class="particles-background" id="particles-background"></div>
+    
+    <!-- Progress bar de scroll -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+    
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <div class="logo">Aninha Bolos</div>
+            <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#menu">Cardápio</a></li>
+                <li><a href="#about">Quem Somos</a></li>
+                <li><a href="#contact">Contato</a></li>
+                <li><a href="#gallery">Galeria</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slides">
+            <div class="hero-slide active" style="background-image: url('https://marmitexdesucesso.com.br/wp-content/uploads/2024/09/tipos-de-salgados-para-lanchonete-1.jpg');"></div>
+            <div class="hero-slide" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwhMR-GE1b2yEGPrBanb9OK5fYVzrNwH6sIQ&s');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <!-- Efeito de vapor -->
+        <div class="steam-container">
+            <div class="steam"></div>
+            <div class="steam"></div>
+            <div class="steam"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Sabores que encantam, momentos que ficam</h1>
+            <p class="hero-subtitle">Os melhores salgados, bolos, pizzas e hambúrgueres feitos com carinho e ingredientes selecionados</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary" id="whatsapp-hero">Pedir pelo WhatsApp</a>
+                <a href="#menu" class="btn btn-secondary">Ver cardápio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <div class="promo-banner" id="promo-banner">
+        <p>🍰 Promoção do dia: Combo família - 20% de desconto! 🍰</p>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="section" id="menu">
+        <h2 class="section-title">Nosso Cardápio</h2>
+        
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="salgados">Salgados</button>
+            <button class="filter-btn" data-filter="bolos">Bolos</button>
+            <button class="filter-btn" data-filter="pizzas">Pizzas</button>
+            <button class="filter-btn" data-filter="hamburgueres">Hambúrgueres</button>
+            <button class="filter-btn" data-filter="combos">Combos</button>
+        </div>
+        
+        <input type="text" class="search-bar" placeholder="Buscar no cardápio...">
+        
+        <div class="menu-grid" id="menu-grid">
+            <!-- Itens serão carregados via JavaScript -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <h2 class="section-title">Quem Somos</h2>
+        <div class="about-content">
+            <p>Há mais de 10 anos, a Aninha Bolos traz o sabor caseiro para sua mesa. Nossa paixão por culinária nos levou a criar receitas únicas que conquistaram o paladar de toda a região.</p>
+            <p>Utilizamos apenas ingredientes selecionados e de alta qualidade, preparados com todo o carinho que sua família merece.</p>
+            <p>Venha conhecer nossa história e se deliciar com nossos produtos!</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <h2 class="section-title">Contato</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Horário de Funcionamento</h3>
+                <p>Segunda a Sábado: 08:00 - 20:00</p>
+                <p>Domingo: 09:00 - 18:00</p>
+                
+                <h3>Endereço</h3>
+                <p>Rua Exemplo, 123 - Bairro, Cidade - Estado</p>
+                
+                <h3>Telefone</h3>
+                <p>(XX) XXXX-XXXX</p>
+            </div>
+            <div class="map-container">
+                <!-- Mapa do Google será inserido aqui -->
+                <div style="width: 100%; height: 300px; background: var(--gradiente-bege); display: flex; align-items: center; justify-content: center; border-radius: var(--borda-radius);">
+                    Mapa do Google (embed)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <h2 class="section-title">Galeria</h2>
+        <div class="gallery-grid">
+            <!-- Fotos serão carregadas via JavaScript -->
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <h2 class="section-title">Perguntas Frequentes</h2>
+        <div class="faq-content">
+            <!-- FAQ será carregado via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#about">Quem Somos</a>
+            <a href="#contact">Contato</a>
+            <a href="#" id="politica-privacidade">Política de Privacidade</a>
+            <a href="#" id="termos-uso">Termos de Uso</a>
+            <a href="#" id="alergenicos">Informações sobre Alergênicos</a>
+        </div>
+        <p>&copy; 2023 Aninha Bolos. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="#" class="whatsapp-float" id="whatsapp-float" aria-label="Fazer pedido pelo WhatsApp">
+        <i>📱</i>
+    </a>
+
+    <!-- Mini Cart -->
+    <div class="mini-cart" id="mini-cart">
+        <h3>Seu Pedido</h3>
+        <div class="cart-items" id="cart-items">
+            <!-- Itens do carrinho serão adicionados aqui -->
+        </div>
+        <div class="cart-total" id="cart-total">Total: R$ 0,00</div>
+        <button class="btn btn-primary" id="finalizar-pedido">Finalizar Pedido</button>
+    </div>
+
+    <!-- Cookie Consent -->
+    <div class="cookie-consent" id="cookie-consent">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <p>Utilizamos cookies para melhorar sua experiência em nosso site. Ao continuar navegando, você concorda com nossa <a href="#" style="color: var(--bege);">Política de Privacidade</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn btn-primary" id="accept-cookies">Aceitar</button>
+                <button class="btn btn-secondary" id="reject-cookies">Recusar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confetti-container"></div>
+
+    <script>
+        // Dados do cardápio (em produção, viriam de um CMS)
+        const menuItems = [
+            {
+                id: 1,
+                name: "Salgados Variados",
+                category: "salgados",
+                description: "Deliciosos salgados fritos e assados: coxinha, risoles, empada e mais.",
+                price: 45.00,
+                unit: "Cento",
+                image: "https://interlasermaquinas.com.br/wp-content/uploads/2023/01/todos-os-tipos-de-salgados.jpg"
+            },
+            {
+                id: 2,
+                name: "Bolo de Chocolate",
+                category: "bolos",
+                description: "Bolo macio de chocolate com cobertura cremosa.",
+                price: 35.00,
+                unit: "Fatia",
+                image: "https://images.aws.nestle.recipes/original/1821a30a8a8acec9f74a1372be582610_sem_t%C3%ADtulo_(18).jpg"
+            },
+            {
+                id: 3,
+                name: "Hambúrguer Artesanal",
+                category: "hamburgueres",
+                description: "Pão brioche, hambúrguer 180g, queijo, alface, tomate e molho especial.",
+                price: 22.00,
+                unit: "Unidade",
+                image: "https://cdn.2rscms.com.br/imgcache/5054/uploads/5054/receitas/hamburgues-molho-marinada.jpg.webp"
+            },
+            {
+                id: 4,
+                name: "Pizza Margherita",
+                category: "pizzas",
+                description: "Molho de tomate, mussarela, manjericão fresco e azeite.",
+                price: 48.00,
+                unit: "Grande (8 fatias)",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwhMR-GE1b2yEGPrBanb9OK5fYVzrNwH6sIQ&s"
+            },
+            {
+                id: 5,
+                name: "Combo Família",
+                category: "combos",
+                description: "1 pizza grande + 20 salgados + refrigerante 2L",
+                price: 89.90,
+                unit: "Combo",
+                image: "https://marmitexdesucesso.com.br/wp-content/uploads/2024/09/tipos-de-salgados-para-lanchonete-1.jpg"
+            }
+        ];
+
+        // Variáveis globais
+        let cart = [];
+        let currentFilter = 'all';
+        let currentSearch = '';
+
+        // Inicialização quando o DOM estiver carregado
+        document.addEventListener('DOMContentLoaded', function() {
+            // Configurar partículas de fundo
+            createParticles();
+            
+            // Configurar hero slider
+            initHeroSlider();
+            
+            // Carregar cardápio
+            renderMenuItems();
+            
+            // Configurar observador de interseção para animações
+            setupIntersectionObserver();
+            
+            // Configurar scroll progress
+            setupScrollProgress();
+            
+            // Configurar filtros
+            setupFilters();
+            
+            // Configurar busca
+            setupSearch();
+            
+            // Configurar botões WhatsApp
+            setupWhatsAppButtons();
+            
+            // Configurar mini-cart
+            setupMiniCart();
+            
+            // Configurar consentimento de cookies
+            setupCookieConsent();
+            
+            // Configurar menu mobile
+            setupMobileMenu();
+            
+            // Configurar animação do header no scroll
+            setupHeaderScroll();
+        });
+
+        // Função para criar partículas de fundo
+        function createParticles() {
+            const container = document.getElementById('particles-background');
+            const particleCount = 20;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Posição e tamanho aleatórios
+                const size = Math.random() * 40 + 10;
+                const left = Math.random() * 100;
+                const animationDuration = Math.random() * 30 + 20;
+                
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${left}%`;
+                particle.style.animationDuration = `${animationDuration}s`;
+                particle.style.animationDelay = `${Math.random() * 5}s`;
+                particle.style.opacity = Math.random() * 0.3 + 0.1;
+                
+                container.appendChild(particle);
+            }
+        }
+
+        // Função para configurar a barra de progresso do scroll
+        function setupScrollProgress() {
+            const progressBar = document.getElementById('scroll-progress');
+            
+            window.addEventListener('scroll', function() {
+                const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (window.scrollY / windowHeight) * 100;
+                progressBar.style.width = `${scrolled}%`;
+            });
+        }
+
+        // Função para configurar animação do header no scroll
+        function setupHeaderScroll() {
+            const header = document.getElementById('header');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        }
+
+        // Função para configurar observador de interseção
+        function setupIntersectionObserver() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            // Observar todos os itens do menu
+            document.querySelectorAll('.menu-item').forEach(item => {
+                observer.observe(item);
+            });
+        }
+
+        // Função para inicializar o slider do hero
+        function initHeroSlider() {
+            const slides = document.querySelectorAll('.hero-slide');
+            let currentSlide = 0;
+            
+            setInterval(() => {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides[currentSlide].classList.add('active');
+            }, 5000);
+        }
+
+        // Função para renderizar os itens do cardápio
+        function renderMenuItems() {
+            const menuGrid = document.getElementById('menu-grid');
+            menuGrid.innerHTML = '';
+            
+            const filteredItems = menuItems.filter(item => {
+                const matchesFilter = currentFilter === 'all' || item.category === currentFilter;
+                const matchesSearch = item.name.toLowerCase().includes(currentSearch.toLowerCase()) || 
+                                     item.description.toLowerCase().includes(currentSearch.toLowerCase());
+                return matchesFilter && matchesSearch;
+            });
+            
+            filteredItems.forEach((item, index) => {
+                const menuItem = document.createElement('div');
+                menuItem.className = 'menu-item';
+                menuItem.dataset.category = item.category;
+                
+                // Atraso para animação em cascata
+                menuItem.style.animationDelay = `${index * 0.1}s`;
+                
+                menuItem.innerHTML = `
+                    <div class="menu-item-img-container">
+                        <img src="${item.image}" alt="${item.name}" class="menu-item-img" loading="lazy">
+                        <div class="menu-item-overlay">
+                            <button class="btn btn-primary btn-small quick-view" data-id="${item.id}">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">${item.name}</h3>
+                        <p class="menu-item-desc">${item.description}</p>
+                        <div class="menu-item-price">${item.price.toFixed(2)}</div>
+                        <div class="menu-item-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-id="${item.id}">Adicionar</button>
+                            <button class="btn btn-secondary btn-small order-now" data-id="${item.id}">Pedir Agora</button>
+                        </div>
+                    </div>
+                `;
+                
+                menuGrid.appendChild(menuItem);
+            });
+            
+            // Adicionar eventos aos botões
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.dataset.id);
+                    addToCart(itemId);
+                });
+            });
+            
+            document.querySelectorAll('.order-now').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.dataset.id);
+                    orderNow(itemId);
+                });
+            });
+            
+            document.querySelectorAll('.quick-view').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.dataset.id);
+                    quickView(itemId);
+                });
+            });
+            
+            // Reconfigurar observador para os novos itens
+            setTimeout(() => {
+                document.querySelectorAll('.menu-item').forEach(item => {
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('visible');
+                            }
+                        });
+                    }, {
+                        threshold: 0.1,
+                        rootMargin: '0px 0px -50px 0px'
+                    });
+                    
+                    observer.observe(item);
+                });
+            }, 100);
+        }
+
+        // Função para visualização rápida
+        function quickView(itemId) {
+            const item = menuItems.find(i => i.id === itemId);
+            if (!item) return;
+            
+            showToast(`Visualizando: ${item.name}`, 'success');
+        }
+
+        // Função para mostrar toast
+        function showToast(message, type = 'success') {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.className = `toast ${type}`;
+            toast.classList.add('active');
+            
+            setTimeout(() => {
+                toast.classList.remove('active');
+            }, 3000);
+        }
+
+        // Função para configurar filtros
+        function setupFilters() {
+            document.querySelectorAll('.filter-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    document.querySelector('.filter-btn.active').classList.remove('active');
+                    this.classList.add('active');
+                    currentFilter = this.dataset.filter;
+                    renderMenuItems();
+                });
+            });
+        }
+
+        // Função para configurar busca
+        function setupSearch() {
+            const searchBar = document.querySelector('.search-bar');
+            searchBar.addEventListener('input', function() {
+                currentSearch = this.value;
+                renderMenuItems();
+            });
+        }
+
+        // Função para configurar botões WhatsApp
+        function setupWhatsAppButtons() {
+            const phoneNumber = '55XXXXXXXXX'; // Substituir pelo número real
+            const defaultMessage = encodeURIComponent('Olá! Gostaria de fazer um pedido da Aninha Bolos.');
+            
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${defaultMessage}`;
+            
+            document.getElementById('whatsapp-hero').href = whatsappUrl;
+            document.getElementById('whatsapp-float').href = whatsappUrl;
+        }
+
+        // Função para adicionar item ao carrinho
+        function addToCart(itemId) {
+            const item = menuItems.find(i => i.id === itemId);
+            if (!item) return;
+            
+            const existingItem = cart.find(i => i.id === itemId);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    ...item,
+                    quantity: 1
+                });
+            }
+            
+            updateMiniCart();
+            showMiniCart();
+            showToast(`${item.name} adicionado ao carrinho!`, 'success');
+            
+            // Efeito de confete
+            createConfetti();
+        }
+
+        // Função para criar efeito de confete
+        function createConfetti() {
+            const container = document.getElementById('confetti-container');
+            container.style.display = 'block';
+            
+            // Limpar confetti anterior
+            container.innerHTML = '';
+            
+            // Criar novos confetti
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                
+                // Posição e cores aleatórias
+                const left = Math.random() * 100;
+                const colors = ['#7A4B2B', '#F5E1C6', '#25D366', '#FFFFFF', '#FFD700'];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                const size = Math.random() * 10 + 5;
+                const animationDuration = Math.random() * 3 + 2;
+                
+                confetti.style.left = `${left}%`;
+                confetti.style.backgroundColor = color;
+                confetti.style.width = `${size}px`;
+                confetti.style.height = `${size}px`;
+                confetti.style.animationDuration = `${animationDuration}s`;
+                confetti.style.animationDelay = `${Math.random() * 0.5}s`;
+                
+                container.appendChild(confetti);
+            }
+            
+            // Esconder após a animação
+            setTimeout(() => {
+                container.style.display = 'none';
+            }, 5000);
+        }
+
+        // Função para pedir item imediatamente
+        function orderNow(itemId) {
+            const item = menuItems.find(i => i.id === itemId);
+            if (!item) return;
+            
+            const phoneNumber = '55XXXXXXXXX'; // Substituir pelo número real
+            const message = encodeURIComponent(`Olá! Gostaria de pedir: ${item.name} - R$ ${item.price.toFixed(2)}.`);
+            
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Função para configurar mini-cart
+        function setupMiniCart() {
+            document.getElementById('finalizar-pedido').addEventListener('click', finalizeOrder);
+        }
+
+        // Função para atualizar mini-cart
+        function updateMiniCart() {
+            const cartItems = document.getElementById('cart-items');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartItems.innerHTML = '';
+            
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                
+                const cartItem = document.createElement('div');
+                cartItem.className = 'cart-item';
+                cartItem.innerHTML = `
+                    <span>${item.name} (${item.quantity}x)</span>
+                    <span>R$ ${itemTotal.toFixed(2)}</span>
+                `;
+                
+                cartItems.appendChild(cartItem);
+            });
+            
+            cartTotal.textContent = `Total: R$ ${total.toFixed(2)}`;
+        }
+
+        // Função para mostrar mini-cart
+        function showMiniCart() {
+            document.getElementById('mini-cart').classList.add('active');
+        }
+
+        // Função para finalizar pedido
+        function finalizeOrder() {
+            if (cart.length === 0) return;
+            
+            const phoneNumber = '55XXXXXXXXX'; // Substituir pelo número real
+            
+            let message = 'Olá! Gostaria de fazer o seguinte pedido:\n\n';
+            
+            cart.forEach(item => {
+                message += `• ${item.quantity}x ${item.name} - R$ ${(item.price * item.quantity).toFixed(2)}\n`;
+            });
+            
+            message += `\nTotal: R$ ${cart.reduce((total, item) => total + (item.price * item.quantity), 0).toFixed(2)}`;
+            message += '\n\nNome: \nTelefone: \nEndereço: ';
+            
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+            
+            // Limpar carrinho após pedido
+            cart = [];
+            updateMiniCart();
+            document.getElementById('mini-cart').classList.remove('active');
+            
+            // Efeito de confete
+            createConfetti();
+        }
+
+        // Função para configurar consentimento de cookies
+        function setupCookieConsent() {
+            const cookieConsent = document.getElementById('cookie-consent');
+            const acceptCookies = document.getElementById('accept-cookies');
+            const rejectCookies = document.getElementById('reject-cookies');
+            
+            // Verificar se o usuário já consentiu
+            if (!localStorage.getItem('cookieConsent')) {
+                setTimeout(() => {
+                    cookieConsent.classList.add('active');
+                }, 1000);
+            }
+            
+            acceptCookies.addEventListener('click', () => {
+                localStorage.setItem('cookieConsent', 'accepted');
+                cookieConsent.classList.remove('active');
+            });
+            
+            rejectCookies.addEventListener('click', () => {
+                localStorage.setItem('cookieConsent', 'rejected');
+                cookieConsent.classList.remove('active');
+            });
+        }
+
+        // Função para configurar menu mobile
+        function setupMobileMenu() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            
+            menuToggle.addEventListener('click', () => {
+                if (navLinks.style.display === 'flex') {
+                    navLinks.style.display = 'none';
+                } else {
+                    navLinks.style.display = 'flex';
+                    navLinks.style.flexDirection = 'column';
+                    navLinks.style.position = 'absolute';
+                    navLinks.style.top = '100%';
+                    navLinks.style.left = '0';
+                    navLinks.style.right = '0';
+                    navLinks.style.background = 'var(--gradiente-marrom)';
+                    navLinks.style.padding = '1rem';
+                    navLinks.style.boxShadow = '0 10px 20px rgba(0,0,0,0.2)';
+                }
+            });
+            
+            // Fechar menu ao clicar em um link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth < 768) {
+                        navLinks.style.display = 'none';
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>
